@@ -18,6 +18,8 @@ dependencies {
     compileOnly("org.geysermc.geyser:core:2.10.0-SNAPSHOT") {
         exclude(group = "com.google.code.gson", module = "gson")
         exclude(group = "org.cloudburstmc.netty", module = "netty-transport-raknet")
+        compileOnly(files("libs/Geyser-Spigot.jar"))
+        
     }
 
     compileOnly("org.projectlombok:lombok:1.18.36")
