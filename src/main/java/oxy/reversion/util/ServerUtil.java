@@ -9,6 +9,10 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 
 public class ServerUtil {
+    public static void restartWithInitializer() {
+    GeyserImpl geyser = GeyserImpl.getInstance();
+    restartWithInitializer(geyser, null);
+    }
 
     private static GeyserServer getGeyserServerReflect(GeyserImpl geyser) {
         try {
