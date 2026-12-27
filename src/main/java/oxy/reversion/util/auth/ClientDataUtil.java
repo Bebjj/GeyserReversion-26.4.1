@@ -38,6 +38,7 @@ public class ClientDataUtil {
                 session.setToken(tokenPayload.getToken());
             } else if (packet.getAuthPayload() instanceof CertificateChainPayload certificateChainPayload) {
                 session.setCertChainData(certificateChainPayload.getChain());
+                
             } else {
                 GeyserImpl.getInstance().getLogger().warning("Unknown auth payload! Skin uploading will not work");
             }
